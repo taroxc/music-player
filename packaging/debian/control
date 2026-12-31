@@ -13,7 +13,8 @@ Build-Depends: cmake,
                libavcodec-dev,
                libavutil-dev,
                libswscale-dev,
-               libicu-dev
+               libicu-dev,
+               libgtest-dev
 Standards-Version: 4.7.2
 Homepage: https://github.com/taroxc/music-player
 Rules-Requires-Root: no

@@ -9,6 +9,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include(GNUInstallDirs)
+include(CTest)
 
 find_package(CutefishToolkit REQUIRED)
 find_package(PkgConfig REQUIRED)
@@ -75,3 +76,7 @@ cutefish_add_translations(cutefish-music-player SOURCES src DESKTOP_FILES cutefi
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/cutefish-music-player.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # Fallback for systems without the cutefish icon theme; the theme's copy wins there.
 install(FILES data/cutefish-music.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
+
+if(BUILD_TESTING)
+    add_subdirectory(tests)
+endif()
