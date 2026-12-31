@@ -15,6 +15,10 @@ mkdir -p "${1:?an output directory is needed}"
 out="$(cd "$1" && pwd)"
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
+# Containers and cross-user builds trip git's dubious-ownership check; this
+# scopes the exception to this script's git calls.
+export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=safe.directory GIT_CONFIG_VALUE_0='*'
+
 version="$(git show HEAD:CMakeLists.txt | sed -n 's/^project(.* VERSION \([0-9.]*\) .*/\1/p')"
 [[ -n "$version" ]] || { echo "No version in CMakeLists.txt" >&2; exit 1; }
 

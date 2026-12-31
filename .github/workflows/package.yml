@@ -42,6 +42,11 @@ jobs:
       - name: Install the build dependencies
         run: packaging/install-build-deps.sh
 
+      # The checkout's owner differs from the container user's, which git
+      # refuses without an exception.
+      - name: Trust the checkout
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
       - name: Build the package
         run: packaging/build-deb.sh out
 
