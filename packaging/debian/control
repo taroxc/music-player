@@ -1,0 +1,28 @@
+Source: cutefish-music-player
+Section: sound
+Priority: optional
+Maintainer: taroxc <64540135+taroxc@users.noreply.github.com>
+Build-Depends: cmake,
+               debhelper-compat (= 13),
+               ninja-build,
+               pkgconf,
+               gettext,
+               cutefish-toolkit,
+               libmpv-dev,
+               libavformat-dev,
+               libavcodec-dev,
+               libavutil-dev,
+               libswscale-dev,
+               libicu-dev
+Standards-Version: 4.7.2
+Homepage: https://github.com/taroxc/music-player
+Rules-Requires-Root: no
+
+Package: cutefish-music-player
+Architecture: amd64 arm64
+Depends: libmpv2,
+         ${misc:Depends},
+         ${shlibs:Depends}
+Description: music player for the Cutefish desktop
+ Plays and manages your music collection: a scanned library, playlists,
+ queue and saved playlists, with MPRIS and media keys.

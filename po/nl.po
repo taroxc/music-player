@@ -1,0 +1,525 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-music-player\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-12-30 22:02-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/player.cpp
+msgid "mpv could not be started"
+msgstr ""
+
+#: src/sleepinhibitor.cpp
+msgid "Playing music"
+msgstr ""
+
+#: src/sleepinhibitor.cpp src/views/dialogs.cpp src/views/mainwindow.cpp
+#: cutefish-music-player.desktop
+msgid "Music Player"
+msgstr ""
+
+#. TRANSLATORS: a track's own title, then its language.
+#: src/tracks.cpp
+#, python-brace-format
+msgid "{title} ({language})"
+msgstr ""
+
+#: src/tracks.cpp
+#, python-brace-format
+msgid "Track {number}"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Cancel"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Open URL"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Open"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Play and manage your music collection."
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Settings"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/libraryview.cpp
+msgid "Library"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Remove"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "No folders"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Add a music folder"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Add…"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Add Music Folder"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Playback"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Play or pause"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Previous or next song"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 5 seconds"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Back or forward 30 seconds"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Go to the start"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Volume up or down"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/playerbar.cpp
+msgid "Mute"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Save Queue as Playlist"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Window"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Open a file"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Open a URL"
+msgstr ""
+
+#. TRANSLATORS: key names stay as they are.
+#: src/views/dialogs.cpp
+msgid "Keyboard shortcuts"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Ctrl+?"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Close"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Media Info"
+msgstr ""
+
+#. TRANSLATORS: a bit rate in kilobits per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} kb/s"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Location"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Format"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Size"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Duration"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Video"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Codec"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Resolution"
+msgstr ""
+
+#. TRANSLATORS: a picture's width and height in pixels.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{width} × {height}"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Frame rate"
+msgstr ""
+
+#. TRANSLATORS: a frame rate in frames per second.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} fps"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Bit rate"
+msgstr ""
+
+#: src/views/dialogs.cpp src/views/mainwindow.cpp
+msgid "Audio"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Channels"
+msgstr ""
+
+#: src/views/dialogs.cpp
+msgid "Sample rate"
+msgstr ""
+
+#. TRANSLATORS: a sample rate in hertz.
+#: src/views/dialogs.cpp
+#, python-brace-format
+msgid "{rate} Hz"
+msgstr ""
+
+#: src/views/libraryview.cpp
+#, python-brace-format
+msgid "{n} track"
+msgid_plural "{n} tracks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/views/libraryview.cpp
+msgid "Search"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Artists"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Albums"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Genres"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Songs"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Playlists"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Unknown Artist"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Unknown Album"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Unknown Genre"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Various Artists"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Scanning…"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "Add a music folder in Settings to begin"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "No songs found"
+msgstr ""
+
+#: src/views/libraryview.cpp
+msgid "No matching songs"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Drop to Play"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Open Music"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Audio files (*.aac *.aif *.aiff *.ape *.flac *.m4a *.m4b *.mka *.mp3 *.oga *.ogg *.opus *.wav *.wma *.wv)"
+msgstr ""
+
+#. TRANSLATORS: keep the ASCII parentheses and the pattern in them unchanged.
+#: src/views/mainwindow.cpp
+msgid "All files (*)"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Save"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "New Playlist"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Create"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Playlist Not Created"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "A playlist named “{name}” already exists."
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "OK"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "New Playlist…"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Rename Playlist"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Rename"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Playlist Not Renamed"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Delete Playlist"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+#, python-brace-format
+msgid "“{name}” will be deleted."
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Delete"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "About Music Player"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Settings…"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Hide Music Player"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Quit Music Player"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "File"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Open File…"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Open URL…"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Open Recent"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Clear Recent"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Rescan Library"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Show in Files"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Close Window"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Play"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Previous"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Next"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Speed"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Repeat"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Shuffle"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Save Queue as Playlist…"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/playerbar.cpp
+msgid "Pause"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Minimize"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Zoom"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Help"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "No Audio Tracks"
+msgstr ""
+
+#. TRANSLATORS: the normal playback speed.
+#: src/views/mainwindow.cpp
+msgid "Normal"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Add to Playlist"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Playlist"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Remove from Queue"
+msgstr ""
+
+#: src/views/mainwindow.cpp src/views/queueview.cpp
+msgid "Clear Queue"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Rename…"
+msgstr ""
+
+#: src/views/mainwindow.cpp
+msgid "Add to Queue"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Unmute"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Queue"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Not Playing"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Repeat One"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Repeat All"
+msgstr ""
+
+#: src/views/playerbar.cpp
+msgid "Repeat Off"
+msgstr ""
+
+#: src/views/queueview.cpp
+msgid "Queue is empty"
+msgstr ""
+
+#: src/views/viewmodebuttons.cpp
+msgid "Grid"
+msgstr ""
+
+#: src/views/viewmodebuttons.cpp
+msgid "List"
+msgstr ""
+
+#: cutefish-music-player.desktop
+msgid "Play music and manage your music library"
+msgstr ""
+
+#: cutefish-music-player.desktop
+msgid "Music;Audio;Player;Library;"
+msgstr ""
